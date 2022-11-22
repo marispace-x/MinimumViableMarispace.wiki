@@ -1,8 +1,8 @@
 |Developer|Company|Programming-languages|other assets(like DevOps etc.)|
 |---------|-------|---------------------|------------|
-|Patrik Michalski|Kiel University Informatik|?|?|
-|Nelson Tavares de Sousa|Kiel University Informatik|?|?|
-|Matthias Renz|Kiel University Informatik|?|?|
+|Patrik Thomas, Michalski|Kiel University; Computer Science|Java, Python|(Ship) routing|
+|Nelson Tavares de Sousa|Kiel University; Computer Science|?|?|
+|Matthias Renz|Kiel University; Computer Science|?|?|
 |Andrew Kenworthy|Stackable GmbH|?|?|
 |Sebastian Bernauer|Stackable GmbH|?|?|
 |Lars Francke|Stackable GmbH|?|?|
@@ -13,4 +13,4 @@
 |Charlotte Imenkamp|Fraunhofer IGD|?|?|
 |Felix Schmidt|Fraunhofer IGD|?|?|
 |Helge Wrede|Fraunhofer IGD|?|?|
-|Vasco Grossmann|Kiel University Informatik|?|?|
+|Vasco Grossmann|Kiel University; Computer Science|?|?|
