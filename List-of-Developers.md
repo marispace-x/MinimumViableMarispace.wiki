@@ -11,6 +11,6 @@
 |Paulo Lory|IONOS SE|?|?|
 |Marcel Louwers|TrueOcean GmbH|Go, JS, C/C++|IoT-Design/Implementation|
 |Charlotte Imenkamp|Fraunhofer IGD|?|?|
-|Felix Schmidt|Fraunhofer IGD|Go,Python|?|
+|Felix Schmidt|Fraunhofer IGD|Go, Python|?|
 |Helge Wrede|Fraunhofer IGD|?|?|
 |Vasco Grossmann|Kiel University,<br>Computer Science|?|?|
